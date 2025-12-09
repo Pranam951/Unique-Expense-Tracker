@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unique Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1 class="title">💰 Expense Tracker</h1>
+
+    <!-- ADD EXPENSE FORM -->
+    <div class="expense-form">
+        <input type="text" id="title" placeholder="Expense Title">
+        <input type="number" id="amount" placeholder="Amount">
+        <select id="category">
+            <option value="Food">Food</option>
+            <option value="Transport">Transport</option>
+            <option value="Entertainment">Entertainment</option>
+            <option value="Others">Others</option>
+        </select>
+        <button id="addExpense">➕ Add</button>
+    </div>
+
+    <!-- SEARCH & FILTER -->
+    <div class="controls">
+        <input type="text" id="search" placeholder="Search expense...">
+        <select id="filterCategory">
+            <option value="All">All</option>
+            <option value="Food">Food</option>
+            <option value="Transport">Transport</option>
+            <option value="Entertainment">Entertainment</option>
+            <option value="Others">Others</option>
+        </select>
+    </div>
+
+    <!-- EXPENSE LIST -->
+    <div class="expense-list" id="expenseList">
+        <!-- Expenses will appear as cards -->
+    </div>
+
+    <!-- TOTAL EXPENSE -->
+    <div class="total-card">
+        Total Expense: <span id="totalAmount">0</span> 💵
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
